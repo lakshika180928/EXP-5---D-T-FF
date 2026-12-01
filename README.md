@@ -18,7 +18,7 @@ Q(next) = T ⊕ Q   (Q(next) = Q if T = 0, Q(next) = Q' if T = 1)
 ![image](https://github.com/lakshika180928/EXP-5---D-T-FF/blob/main/Screenshot%202026-12-01%20182650.png)
 ## Testbench Program
 ![image](https://github.com/lakshika180928/EXP-5---D-T-FF/blob/main/Screenshot%202026-12-01%20182717.png)
-
+![image](https://github.com/lakshika180928/EXP-5---D-T-FF/blob/main/Screenshot%202026-12-01%20182749.png)
 
 ## Truth Table
 
